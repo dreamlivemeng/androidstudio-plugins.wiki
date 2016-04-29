@@ -13,7 +13,6 @@ Welcome to the androidstudio-plugins wiki!
 PS：大家注意请按照 [Markdown 规范](https://github.com/android-cn/blog/blob/master/dev-tool/markdown.md)在每行后面添加两个空格及回车表示换行。  
 
 插件添加示例：  
-#### 一、优秀插件  
 1. Android ButterKnife Zelezny  
 ButterKnife是一个专注于Android系统的View注入框架,可以减少大量的findViewById以及setOnClickListener代码，可视化一键生成。PS:效果图就不贴了，打开插件下载地址和源码地址都能看见，而且据多了加载效果图蛮卡的。  
 插件下载地址：https://plugins.jetbrains.com/plugin/7369?pr=androidstudio  
