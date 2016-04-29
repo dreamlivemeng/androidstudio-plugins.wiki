@@ -15,7 +15,7 @@ PS：大家注意请按照 [Markdown 规范](https://github.com/android-cn/blog/
 插件添加示例： 
 ``` markdown 
 1. Android ButterKnife Zelezny  
-ButterKnife是一个专注于Android系统的View注入框架,可以减少大量的findViewById以及setOnClickListener代码，可视化一键生成。  
+ButterKnife是一个专注于Android系统的View注入框架,可视化一键生成。  
 插件下载地址：https://plugins.jetbrains.com/plugin/7369?pr=androidstudio  
 插件源码地址： https://github.com/avast/android-butterknife-zelezny  
 插件教程：http://blog.csdn.net/dreamlivemeng/article/details/51261170  
