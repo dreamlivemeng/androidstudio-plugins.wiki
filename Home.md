@@ -8,7 +8,7 @@ Welcome to the androidstudio-plugins wiki!
 `第三行`：`插件下载地址：`+ url  
 以上三行是必须的。其他可选信息如下：  
 `第四行`：`插件开源地址：`+ url  
-`第五行`：`插件实用地址：`+ url  
+`第五行`：`插件教程地址：`+ url  
 `第六行`：推荐指数(一星到五星)    
 PS：大家注意请按照 [Markdown 规范](https://github.com/android-cn/blog/blob/master/dev-tool/markdown.md)在每行后面添加两个空格及回车表示换行。  
 
