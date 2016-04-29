@@ -9,7 +9,7 @@ Welcome to the androidstudio-plugins wiki!
 以上三行是必须的。其他可选信息如下：  
 `第四行`：`插件开源地址：`+ url  
 `第五行`：`插件实用地址：`+ url  
-`第六行`：插件实用指数(一星到五星)    
+`第六行`：推荐指数(一星到五星)    
 PS：大家注意请按照 [Markdown 规范](https://github.com/android-cn/blog/blob/master/dev-tool/markdown.md)在每行后面添加两个空格及回车表示换行。  
 
 插件添加示例： 
@@ -19,7 +19,7 @@ ButterKnife是一个专注于Android系统的View注入框架,可视化一键生
 插件下载地址：https://plugins.jetbrains.com/plugin/7369?pr=androidstudio  
 插件源码地址： https://github.com/avast/android-butterknife-zelezny  
 插件教程：http://blog.csdn.net/dreamlivemeng/article/details/51261170  
-使用指数：五星  
+推荐指数：五星  
 ```  
 PS：如果大家对优秀插件的汇总有好的建议或意见，欢迎反馈给我  
 邮箱：[dreamlivemeng@gmail.com](mailto:dreamlivemeng@gmail.com)
